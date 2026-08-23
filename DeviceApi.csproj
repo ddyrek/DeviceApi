@@ -17,9 +17,6 @@
 
   <ItemGroup>
     <Folder Include="Application\Device\GetDevice\" />
-    <Folder Include="Application\Device\CreateDevice\" />
-    <Folder Include="Application\Device\DeleteDevice\" />
-    <Folder Include="Application\Device\UpdateDevice\" />
     <Folder Include="Application\Category\" />
   </ItemGroup>
 

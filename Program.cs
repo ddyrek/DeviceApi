@@ -1,4 +1,8 @@
+using DeviceApi.Application.Device.CreateDevice;
+using DeviceApi.Application.Device.DeleteDevice;
+using DeviceApi.Application.Device.GetDeviceById;
 using DeviceApi.Application.Device.GetDeviceList;
+using DeviceApi.Application.Device.UpdateDevice;
 using DeviceApi.Common;
 using DeviceApi.Infrsastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
@@ -14,6 +18,11 @@ builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(connect
 // Add services to the container.
 builder.Services.AddScoped<GetDeviceListHandler>();
 //builder.Services.AddScoped<IQueryHandler<GetDeviceListQuery, IEnumerable<DeviceListDto>>, GetDeviceListHandler>();
+builder.Services.AddScoped<CreateDeviceHandler>();
+builder.Services.AddScoped<GetDeviceByIdHandler>();
+builder.Services.AddScoped<UpdateDeviceHandler>();
+builder.Services.AddScoped<DeleteDeviceHandler>();
+
 
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi

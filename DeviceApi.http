@@ -8,3 +8,22 @@ GET {{DeviceApi_HostAddress}}/api/device/
 Accept: application/json
 
 ###
+GET {{DeviceApi_HostAddress}}/api/device/2
+Accept: application/json
+
+###
+
+POST {{DeviceApi_HostAddress}}/api/device/
+Accept: application/json
+
+###
+
+PUT {{DeviceApi_HostAddress}}/api/device/2
+Accept: application/json
+
+###
+
+DELETE {{DeviceApi_HostAddress}}/api/device/2
+Accept: application/json
+
+###
